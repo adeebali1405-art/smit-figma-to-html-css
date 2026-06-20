@@ -1,0 +1,50 @@
+.nave-container{
+    margin-top: 55px;
+    display: flex;
+    justify-content: space-around;
+}
+.head-container{
+margin-top: 60px; 
+display: flex;
+justify-content: space-around;   
+}
+.logos-container{
+margin-top: 70px;
+display: flex;
+justify-content: space-evenly;    
+}
+.Subheading-container{
+margin-top: 90px; 
+display: flex;
+justify-content: space-around;   
+}
+.card-section-container{
+margin-top: 70px; 
+display: flex;
+justify-content: space-around;   
+}
+.subheading2-container{
+margin-top: 70px;
+display: flex;
+justify-content: space-around;    
+}
+.proces-block-container{
+margin-top: 70px;
+display: flex;
+justify-content: space-around;    
+}
+.subheading-3-container{
+margin-top: 70px;
+display: flex;
+justify-content: space-around;    
+}
+.contact-block-container{
+margin-top: 50px;
+display: flex;
+justify-content: space-around;    
+}
+.footer-block-container{
+margin-top: 70px;
+display: flex;
+justify-content: space-around;    
+}
